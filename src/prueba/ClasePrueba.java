@@ -29,9 +29,11 @@ public class ClasePrueba {
 
         ClasePrueba objeto1 = new ClasePrueba(1, "Pedro", 10);
         ClasePrueba objeto2 = new ClasePrueba(2, "Lucía", 20);
+        ClasePrueba objeto3 = new ClasePrueba(4, "Irene", 300);
 
         System.out.println(objeto1.getBebe());  
         System.out.println(objeto2.getBebe());  
-        System.out.println(objeto1.getB());    
+        System.out.println(objeto1.getB()); 
+        System.out.println(objeto3.getA());
     }
 }
