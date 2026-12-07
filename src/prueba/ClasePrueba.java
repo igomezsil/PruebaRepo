@@ -35,5 +35,6 @@ public class ClasePrueba {
         System.out.println(objeto2.getBebe());  
         System.out.println(objeto1.getB()); 
         System.out.println(objeto3.getA());
+        System.out.println(objeto3.getB());
     }
 }
